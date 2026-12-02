@@ -1,0 +1,702 @@
+[
+  {
+    "id": "verbos",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Verbos",
+    "descricao": "Tempos, modos e correlação verbal na construção de sentido.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Tempo e modo",
+        "texto": "Localize quando o fato ocorre e como é apresentado. O indicativo enuncia fatos; o subjuntivo pode expressar hipótese, desejo ou possibilidade; o imperativo orienta, pede ou ordena."
+      },
+      {
+        "titulo": "Correlação verbal",
+        "texto": "Observe a relação entre as orações. Em uma condição hipotética, “Se eu estudasse, resolveria a questão”, o imperfeito do subjuntivo combina com o futuro do pretérito."
+      },
+      {
+        "titulo": "Formas irregulares",
+        "texto": "Reconheça a origem da forma: “se eu fizer” vem de fazer; “se eu vir” vem de ver; “se eu vier” vem de vir. A semelhança gráfica não significa igualdade de uso."
+      }
+    ],
+    "exemplo": "“Quando eu revisar o conteúdo, farei o simulado.” A revisão futura condiciona a ação seguinte. Compare com “Se eu revisasse, faria o simulado”.",
+    "atencao": "Ao reescrever, preserve tempo, pessoa e sentido. Uma forma gramaticalmente correta pode mudar a hipótese apresentada no texto.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "pronomes",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Pronomes",
+    "descricao": "Referência, substituição e colocação pronominal.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Referente",
+        "texto": "Localize a palavra retomada por ele, ela, isso, esse ou um pronome relativo. Teste a substituição no trecho para verificar a coerência."
+      },
+      {
+        "titulo": "Função sintática",
+        "texto": "Os pronomes o, a, os, as podem substituir objeto direto. Lhe e lhes podem representar objeto indireto. A escolha depende da regência do verbo, não apenas da pessoa mencionada."
+      },
+      {
+        "titulo": "Colocação",
+        "texto": "Na norma-padrão, palavras negativas e pronomes relativos costumam atrair o pronome átono: “Não me avisaram”; “O documento que lhe enviei”."
+      }
+    ],
+    "exemplo": "“Entreguei o relatório à diretora” pode ser retomado por “Entreguei-o à diretora” ou “Entreguei-lhe o relatório”, com funções diferentes.",
+    "atencao": "“Seu” pode ter referente ambíguo. Descubra a quem se refere pelo contexto antes de trocar o pronome.",
+    "fontes": [
+      {
+        "titulo": "Senado · Seu/sua",
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/seu-sua"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "concordancia",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Concordância",
+    "descricao": "Núcleo do sujeito, flexão verbal e relações nominais.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Encontre o núcleo",
+        "texto": "Identifique o sujeito e seu núcleo antes de flexionar o verbo. Termos intercalados não mudam, por si, essa relação."
+      },
+      {
+        "titulo": "Verbos impessoais",
+        "texto": "Haver com sentido de existir e fazer indicando tempo decorrido ficam no singular. Existir é pessoal e concorda com seu sujeito."
+      },
+      {
+        "titulo": "Concordância nominal",
+        "texto": "Artigos e adjetivos se relacionam com os substantivos. Confira gênero, número e a função da palavra no contexto."
+      }
+    ],
+    "exemplo": "“Havia documentos pendentes”, mas “Existiam documentos pendentes”. Em “A análise dos pedidos terminou”, o núcleo é análise.",
+    "atencao": "Não faça o verbo concordar automaticamente com o substantivo mais próximo.",
+    "fontes": [
+      {
+        "titulo": "Senado · Concordância verbal",
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "regencia",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Regência",
+    "descricao": "Complementos e preposições exigidas por verbos e nomes.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Leia o sentido",
+        "texto": "Um verbo pode mudar de regência conforme seu significado. Na acepção de ver um espetáculo, assistir exige a preposição a na norma-padrão."
+      },
+      {
+        "titulo": "Conserve a preposição",
+        "texto": "Ao usar pronome relativo, preserve a relação exigida: “o assunto de que preciso”; “a norma a que me refiro”."
+      },
+      {
+        "titulo": "Regência nominal",
+        "texto": "Adjetivos, substantivos e advérbios também podem exigir preposição: favorável a, necessidade de, compatível com."
+      }
+    ],
+    "exemplo": "“Refiro-me à decisão” transforma-se em “A decisão a que me refiro”. A preposição continua presente antes do relativo.",
+    "atencao": "Não escolha a preposição apenas pela sonoridade. Identifique a palavra que exige o complemento.",
+    "fontes": [
+      {
+        "titulo": "Senado · Regência nominal",
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "crase",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Crase",
+    "descricao": "Como reconhecer a combinação da preposição com o artigo.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Duas condições",
+        "texto": "No caso mais comum, verifique se o termo anterior pede a preposição a e se o seguinte admite o artigo feminino a."
+      },
+      {
+        "titulo": "Teste de substituição",
+        "texto": "A troca por um equivalente masculino pode ajudar: “dirigiu-se à secretaria” / “dirigiu-se ao setor”. O teste depende da equivalência de estrutura."
+      },
+      {
+        "titulo": "Casos frequentes",
+        "texto": "Observe locuções femininas como à tarde e às vezes. Antes de verbo no infinitivo, não há artigo feminino e não ocorre crase."
+      }
+    ],
+    "exemplo": "“Começou a estudar às oito horas.” Não há crase antes de estudar; na indicação de horário, aparece a contração às.",
+    "atencao": "Acento grave não aparece simplesmente porque a palavra seguinte é feminina. É necessário examinar a construção.",
+    "fontes": [
+      {
+        "titulo": "Senado · Crase",
+        "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "pontuacao",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Pontuação",
+    "descricao": "Vírgulas e sinais que organizam a estrutura e o sentido.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Relações sintáticas",
+        "texto": "Em regra, não separe sujeito de verbo nem verbo de complemento com uma vírgula isolada. Um trecho intercalado pode exigir um par de vírgulas."
+      },
+      {
+        "titulo": "Informações intercaladas",
+        "texto": "Apostos explicativos e vocativos são isolados. Identifique se o trecho explica um nome ou chama o interlocutor."
+      },
+      {
+        "titulo": "Mudança de sentido",
+        "texto": "Compare orações adjetivas restritivas e explicativas. As vírgulas podem alterar quais elementos estão incluídos na afirmação."
+      }
+    ],
+    "exemplo": "“Os candidatos que revisaram acertaram” seleciona um grupo. “Os candidatos, que revisaram, acertaram” apresenta a revisão como explicação sobre o conjunto mencionado.",
+    "atencao": "Pontuar não é apenas marcar pausas de leitura. Verifique a estrutura da frase.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "interpretacao",
+    "disciplina": "Língua Portuguesa",
+    "titulo": "Interpretação de textos",
+    "descricao": "Tema, inferência e efeitos de sentido com apoio no texto.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Ideia central",
+        "texto": "Diferencie o assunto geral da posição efetivamente defendida. Um exemplo ilustra a ideia, mas não representa necessariamente a conclusão inteira."
+      },
+      {
+        "titulo": "Inferência",
+        "texto": "Uma conclusão implícita precisa de apoio textual. Rejeite extrapolações que acrescentam causas, intenções ou certezas ausentes."
+      },
+      {
+        "titulo": "Palavras no contexto",
+        "texto": "Leia expressões figuradas, conectivos e pronomes dentro do parágrafo. Trocar uma palavra exige preservar o sentido naquele uso."
+      }
+    ],
+    "exemplo": "Se o texto afirma que “alguns candidatos revisam à noite”, não se pode concluir que todos revisam nesse horário ou que a revisão só ocorre à noite.",
+    "atencao": "Cuidado com alternativas que trocam “pode” por “sempre” ou uma possibilidade por uma certeza.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "porcentagem",
+    "disciplina": "Matemática",
+    "titulo": "Porcentagem",
+    "descricao": "Base de cálculo, variações sucessivas e pontos percentuais.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Identifique a base",
+        "texto": "p% de um valor corresponde a p/100 multiplicado por esse valor. Antes de calcular, descubra sobre qual quantidade o percentual incide."
+      },
+      {
+        "titulo": "Aumentos e descontos",
+        "texto": "Um aumento de 20% multiplica por 1,20; um desconto de 20% multiplica por 0,80. Variações sucessivas se multiplicam."
+      },
+      {
+        "titulo": "Compare medidas",
+        "texto": "De 30% para 40%, há aumento de 10 pontos percentuais. A variação relativa é 10/30, aproximadamente 33,3%."
+      }
+    ],
+    "exemplo": "Um valor de R$ 200 recebe aumento de 10% e depois desconto de 10%: 200 × 1,10 × 0,90 = R$ 198.",
+    "atencao": "Percentuais iguais de aumento e redução não se anulam quando suas bases são diferentes.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "proporcoes",
+    "disciplina": "Matemática",
+    "titulo": "Razões e proporções",
+    "descricao": "Comparações, divisão proporcional e regra de três.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Razão",
+        "texto": "Uma razão compara grandezas por divisão. Preserve a ordem indicada e converta unidades quando necessário."
+      },
+      {
+        "titulo": "Proporção direta",
+        "texto": "Mantidas as demais condições, se dobrar uma grandeza faz a outra dobrar, a relação é diretamente proporcional."
+      },
+      {
+        "titulo": "Proporção inversa",
+        "texto": "Se dobrar uma grandeza reduz a outra à metade, a relação é inversa. Não aplique a regra de três sem testar essa relação."
+      }
+    ],
+    "exemplo": "Dividir 55 em partes na razão 4:7 significa somar 11 partes. Cada parte vale 5; os valores são 20 e 35.",
+    "atencao": "Em problemas de produção, confira se ritmo, jornada e condições de trabalho permanecem constantes.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "geometria",
+    "disciplina": "Matemática",
+    "titulo": "Geometria e medidas",
+    "descricao": "Perímetro, área, volume e conversão de unidades.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Perímetro e área",
+        "texto": "Perímetro mede o contorno; área mede a superfície. Para um retângulo de lados a e b, o perímetro é 2(a+b) e a área é a × b. Para um triângulo, a área é base × altura ÷ 2."
+      },
+      {
+        "titulo": "Volumes",
+        "texto": "No bloco retangular, multiplique comprimento, largura e altura. Use todas as dimensões na mesma unidade."
+      },
+      {
+        "titulo": "Conversões",
+        "texto": "Uma medida linear, ao ser elevada ao quadrado ou ao cubo, altera o fator de conversão: 1 m² = 10.000 cm²; 1 m³ = 1.000 litros."
+      }
+    ],
+    "exemplo": "Um recipiente de 2 m × 0,8 m × 0,5 m tem volume de 0,8 m³, equivalente a 800 litros.",
+    "atencao": "A figura pode ser ilustrativa. Trabalhe com as medidas informadas e não com a aparência do desenho.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "divisibilidade",
+    "disciplina": "Matemática",
+    "titulo": "Divisibilidade, MDC e MMC",
+    "descricao": "Dividir em partes iguais e encontrar ciclos coincidentes.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Divisores",
+        "texto": "Um número divide outro quando a divisão tem resto zero. A fatoração em primos ajuda a comparar divisores e múltiplos."
+      },
+      {
+        "titulo": "MDC",
+        "texto": "O máximo divisor comum representa a maior medida inteira que divide todas as quantidades sem sobra. Na fatoração, use os fatores comuns com os menores expoentes."
+      },
+      {
+        "titulo": "MMC",
+        "texto": "O mínimo múltiplo comum é útil para ciclos que voltam a coincidir. Na fatoração, use todos os fatores com seus maiores expoentes."
+      }
+    ],
+    "exemplo": "Para cortar peças de 150, 240 e 300 cm no maior tamanho igual sem sobra, calcule MDC(150,240,300) = 30 cm.",
+    "atencao": "Iguale as unidades antes de calcular. “Maior parte sem sobra” sugere MDC; “primeiro reencontro dos ciclos” sugere MMC.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "planilhas",
+    "disciplina": "Informática",
+    "titulo": "Planilhas e fórmulas",
+    "descricao": "Referências de células, funções e cópia de fórmulas.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Referências",
+        "texto": "A1 é relativa; $A$1 fixa linha e coluna. Em $A1, a coluna fica fixa; em A$1, a linha fica fixa durante a cópia."
+      },
+      {
+        "titulo": "Funções",
+        "texto": "SOMA agrega valores; MÉDIA calcula a média aritmética dos valores considerados; SE escolhe um resultado conforme um teste lógico."
+      },
+      {
+        "titulo": "Ordem de leitura",
+        "texto": "Em funções aninhadas, resolva primeiro as partes internas. Confira intervalos, comparadores e referências antes de calcular o resultado."
+      }
+    ],
+    "exemplo": "Ao copiar =B2*$E$1 de C2 para C3, a fórmula se torna =B3*$E$1. A linha da referência relativa muda; a taxa em E1 permanece fixa.",
+    "atencao": "A prova informa uma versão e uma configuração do programa. Separadores e nomes de funções podem variar conforme o idioma.",
+    "fontes": [
+      {
+        "titulo": "Microsoft · Fórmulas no Excel",
+        "url": "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "editor-texto",
+    "disciplina": "Informática",
+    "titulo": "Edição de textos",
+    "descricao": "Formatação, parágrafos, listas e estrutura de documentos.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Caractere e parágrafo",
+        "texto": "Negrito e itálico alteram caracteres. Alinhamento, recuos e espaçamento organizam parágrafos. Identifique qual unidade o comando afeta."
+      },
+      {
+        "titulo": "Seleção e ponto de inserção",
+        "texto": "Um comando pode mudar o texto selecionado ou a formatação do que será digitado. A sequência de ações do enunciado é decisiva."
+      },
+      {
+        "titulo": "Listas e estilos",
+        "texto": "Listas têm regras próprias de numeração. Estilos aplicam um conjunto de formatações e ajudam a manter títulos e texto consistentes."
+      }
+    ],
+    "exemplo": "Ativar negrito, digitar uma palavra e desativá-lo antes da próxima faz apenas a primeira ficar em negrito, se nenhuma outra formatação interferir.",
+    "atencao": "Não confunda espaçamento entre linhas com espaço antes ou depois do parágrafo. Observe a versão do Word indicada na prova.",
+    "fontes": [
+      {
+        "titulo": "Microsoft · Auxílio e aprendizado do Word",
+        "url": "https://support.microsoft.com/pt-br/word/"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "seguranca",
+    "disciplina": "Informática",
+    "titulo": "Segurança e navegação",
+    "descricao": "Conexão protegida, endereços e cuidados com credenciais.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Conexão",
+        "texto": "HTTPS protege a comunicação em trânsito. Isso não garante que o conteúdo seja verdadeiro ou que o responsável pelo site seja honesto."
+      },
+      {
+        "titulo": "Endereço",
+        "texto": "Confira o domínio antes de informar dados. Links, anexos e mensagens de urgência podem ser usados para induzir uma ação indevida."
+      },
+      {
+        "titulo": "Proteção",
+        "texto": "Use senhas distintas, autenticação em dois fatores quando disponível, atualizações e cópias de segurança. Proteção de documento e proteção de conexão são recursos diferentes."
+      }
+    ],
+    "exemplo": "Um endereço com HTTPS que imita o nome de uma instituição continua exigindo verificação. Abra o serviço pelo endereço conhecido antes de fornecer uma senha.",
+    "atencao": "O cadeado não é um certificado de confiabilidade de toda a página.",
+    "fontes": [
+      {
+        "titulo": "CERT.br · Cartilha de Segurança para Internet",
+        "url": "https://cartilha.cert.br/"
+      }
+    ],
+    "juridico": false
+  },
+  {
+    "id": "logica",
+    "disciplina": "Raciocínio Lógico",
+    "titulo": "Proposições e negações",
+    "descricao": "Conectivos, condicional e leis de De Morgan.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Conectivos",
+        "texto": "A conjunção p e q exige ambas verdadeiras. A disjunção inclusiva p ou q é falsa apenas quando ambas são falsas."
+      },
+      {
+        "titulo": "Condicional",
+        "texto": "Se p, então q só é falsa quando p é verdadeira e q é falsa. Sua negação é p e não q."
+      },
+      {
+        "titulo": "De Morgan",
+        "texto": "Negar p e q produz não p ou não q. Negar p ou q produz não p e não q."
+      }
+    ],
+    "exemplo": "A negação de “Se reviso, acerto” é “Reviso e não acerto”. Não basta negar as duas partes da frase original.",
+    "atencao": "A recíproca “Se q, então p” não é, em geral, equivalente à condicional original.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "sequencias",
+    "disciplina": "Raciocínio Lógico",
+    "titulo": "Sequências e padrões",
+    "descricao": "Regularidades, ciclos e posição dos termos.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Observe diferenças",
+        "texto": "Compare termos consecutivos. Diferenças constantes sugerem progressão aritmética, mas sequências podem alternar operações."
+      },
+      {
+        "titulo": "Separe padrões",
+        "texto": "Analise posições pares e ímpares ou blocos repetidos. Um padrão pode atuar nos algarismos, e não nos números inteiros."
+      },
+      {
+        "titulo": "Use o resto",
+        "texto": "Em um ciclo de tamanho k, a divisão da posição por k indica o bloco e sua posição interna. Confira a convenção usada para o resto zero."
+      }
+    ],
+    "exemplo": "Na repetição A, B, C, A, B, C…, a posição 20 tem resto 2 na divisão por 3 e contém B.",
+    "atencao": "Antes de extrapolar, teste a regra em todos os termos fornecidos.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "crimes-funcionais",
+    "disciplina": "Direito Penal",
+    "titulo": "Crimes funcionais",
+    "descricao": "Diferenças essenciais entre peculato, concussão e corrupção passiva.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Peculato",
+        "texto": "No art. 312, observe apropriação ou desvio de bem cuja posse decorre do cargo. Há modalidades próprias, que precisam ser distinguidas pela conduta descrita."
+      },
+      {
+        "titulo": "Concussão",
+        "texto": "O núcleo exigir vantagem indevida, em razão da função, é central para identificar a hipótese do art. 316."
+      },
+      {
+        "titulo": "Corrupção passiva",
+        "texto": "O art. 317 abrange solicitar ou receber vantagem indevida, ou aceitar promessa, em razão da função. Compare esses verbos com exigir."
+      }
+    ],
+    "exemplo": "Ao revisar um caso, destaque: quem age, qual é a conduta, qual vantagem está envolvida e como ela se relaciona com a função.",
+    "atencao": "Não classifique o crime apenas por aparecer dinheiro ou servidor público no enunciado. Leia todos os elementos legais.",
+    "fontes": [
+      {
+        "titulo": "Código Penal · arts. 312, 316 e 317",
+        "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "citacao-penal",
+    "disciplina": "Direito Processual Penal",
+    "titulo": "Citação no processo penal",
+    "descricao": "Finalidade da citação e leitura das formas de comunicação.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Finalidade",
+        "texto": "A citação chama o acusado ao processo para exercer a defesa. Pelo art. 363 do CPP, a formação do processo se completa com a citação do acusado."
+      },
+      {
+        "titulo": "Forma e circunstância",
+        "texto": "O art. 351 prevê mandado quando o réu está no território da jurisdição do juiz. Outras situações exigem examinar a forma específica prevista no CPP."
+      },
+      {
+        "titulo": "Não confundir",
+        "texto": "Intimações comunicam atos e decisões. Identifique o destinatário, o lugar onde se encontra e a etapa processual antes de escolher a regra."
+      }
+    ],
+    "exemplo": "Em uma questão sobre formação do processo, procure o ato de citação. Em uma questão sobre ciência de uma decisão, examine as regras de intimação.",
+    "atencao": "Citação por edital tem pressupostos e efeitos próprios. Não trate ausência de localização como citação pessoal.",
+    "fontes": [
+      {
+        "titulo": "Código de Processo Penal · arts. 351 a 370",
+        "url": "https://legis.senado.leg.br/norma/528776/publicacao/34620736"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "prazos-civis",
+    "disciplina": "Direito Processual Civil",
+    "titulo": "Prazos no CPC",
+    "descricao": "Dias úteis, termo inicial e contagem dos prazos processuais.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Dias úteis",
+        "texto": "A regra do art. 219 do CPC considera dias úteis na contagem de prazos processuais fixados em dias. Não estenda essa regra automaticamente a prazos de outra natureza."
+      },
+      {
+        "titulo": "Começo e vencimento",
+        "texto": "Salvo disposição contrária, exclui-se o dia do começo e inclui-se o do vencimento. Identifique antes qual evento determina o começo na situação apresentada."
+      },
+      {
+        "titulo": "Calendário",
+        "texto": "Suspensões, feriados e regras de publicação influenciam a contagem. O dia da disponibilização não se confunde necessariamente com o da publicação."
+      }
+    ],
+    "exemplo": "Se o primeiro dia contado for uma terça-feira útil, um prazo de três dias úteis termina na quinta-feira, supondo ausência de feriados ou suspensões.",
+    "atencao": "O exemplo é didático. Nas questões, use os eventos e o calendário fornecidos, além da regra aplicável.",
+    "fontes": [
+      {
+        "titulo": "Código de Processo Civil · arts. 219 a 224",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "direitos-fundamentais",
+    "disciplina": "Direito Constitucional",
+    "titulo": "Direitos e garantias fundamentais",
+    "descricao": "Leitura do art. 5º: direitos, limites e garantias.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Direitos e proteção",
+        "texto": "O art. 5º trata, entre outros temas, de igualdade, liberdade e proteção jurídica. Leia o comando e as condições de cada inciso."
+      },
+      {
+        "titulo": "Legalidade",
+        "texto": "A obrigação de fazer ou deixar de fazer algo depende de lei, nos termos constitucionais. Compare a regra com a situação concreta apresentada."
+      },
+      {
+        "titulo": "Liberdades",
+        "texto": "Liberdade de expressão, crença e exercício profissional têm redações e condições próprias. Evite transformar uma regra específica em afirmação absoluta."
+      }
+    ],
+    "exemplo": "Na liberdade profissional, o texto constitucional remete às qualificações que a lei estabelecer. Uma alternativa que elimina essa ressalva muda a regra.",
+    "atencao": "Leia expressões como “nos termos da lei” e “salvo”. Elas podem determinar a resposta.",
+    "fontes": [
+      {
+        "titulo": "Constituição Federal · art. 5º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm?contraste=1"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "deveres-servidor",
+    "disciplina": "Direito Administrativo",
+    "titulo": "Deveres do servidor",
+    "descricao": "Deveres, proibições e responsabilidade no Estatuto paulista.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Deveres",
+        "texto": "O art. 241 da Lei paulista 10.261/1968 trata de assiduidade, pontualidade, zelo, urbanidade e outros deveres funcionais."
+      },
+      {
+        "titulo": "Ordens superiores",
+        "texto": "A obediência funcional não elimina o dever de representar diante de ordem manifestamente ilegal. Observe a redação do Estatuto."
+      },
+      {
+        "titulo": "Classifique a regra",
+        "texto": "Separe dever, proibição e consequência disciplinar. A descrição da conduta não dispensa a leitura da hipótese e do procedimento previstos na lei."
+      }
+    ],
+    "exemplo": "Diante de uma ordem manifestamente ilegal, a revisão deve considerar a previsão de representação, e não uma ideia de obediência sem limites.",
+    "atencao": "A legislação estadual tem alterações. Confira a redação consolidada e a data de referência do exercício.",
+    "fontes": [
+      {
+        "titulo": "ALESP · Lei 10.261/1968, arts. 241 e seguintes",
+        "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1968/lei-10261-28.10.1968.html"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "rotinas-cartorarias",
+    "disciplina": "Normas da Corregedoria Geral da Justiça",
+    "titulo": "Rotinas cartorárias",
+    "descricao": "Um roteiro para revisar atos, documentos e responsabilidades.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Localize o ato",
+        "texto": "Separe atendimento, autuação, expedição e movimentação. Na leitura da norma, identifique o que deve ser feito e por quem."
+      },
+      {
+        "titulo": "Monte uma ficha",
+        "texto": "Registre para cada dispositivo: ato, responsável, condição, documento e eventual prazo. Preserve as exceções ao lado da regra."
+      },
+      {
+        "titulo": "Confira a versão",
+        "texto": "Consulte as Normas de Serviço e seus atos de alteração. Um procedimento de prova antiga pode ter mudado com a evolução dos sistemas."
+      }
+    ],
+    "exemplo": "Ao estudar uma questão de autuação, anote separadamente a abertura do feito, sua identificação e a organização de documentos. Em seguida, localize o dispositivo cobrado.",
+    "atencao": "Este roteiro organiza a revisão; os requisitos específicos devem ser conferidos no texto normativo aplicável.",
+    "fontes": [
+      {
+        "titulo": "TJSP · Normas de Serviço anotadas",
+        "url": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=59256"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "organizacao-tjsp",
+    "disciplina": "Legislação Interna",
+    "titulo": "Fontes e organização do TJ-SP",
+    "descricao": "Como separar Regimento, normas de serviço e atos administrativos.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Regimento Interno",
+        "texto": "Organiza o funcionamento do Tribunal. Ao revisar um dispositivo, identifique o órgão mencionado e a competência ou o procedimento tratado."
+      },
+      {
+        "titulo": "Outras fontes",
+        "texto": "Carreira, sistemas e rotinas podem ser disciplinados em leis, resoluções, provimentos e normas de serviço. Localize a fonte expressamente exigida no edital."
+      },
+      {
+        "titulo": "Leitura orientada",
+        "texto": "Faça um índice por tema e norma. Anote número, artigo e data da versão consultada, especialmente nos assuntos com implantação de sistemas."
+      }
+    ],
+    "exemplo": "Uma pergunta sobre pauta de sessão remete a regras de funcionamento. Uma pergunta sobre teletrabalho exige localizar o ato administrativo específico.",
+    "atencao": "Não transfira uma regra de uma fonte para outra só porque ambas tratam de servidores ou do Tribunal.",
+    "fontes": [
+      {
+        "titulo": "TJSP · Regimento Interno",
+        "url": "https://www.tjsp.jus.br/Download/Portal/Biblioteca/Biblioteca/Legislacao/RegimentoInternoTJSP.pdf"
+      }
+    ],
+    "juridico": true
+  },
+  {
+    "id": "atualidades",
+    "disciplina": "Atualidades",
+    "titulo": "Leitura crítica de atualidades",
+    "descricao": "Contexto, datas e fontes para compreender notícias.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Registre o contexto",
+        "texto": "Anote data, lugar, atores e fato principal. Diferencie a data da notícia daquela em que o evento ocorreu."
+      },
+      {
+        "titulo": "Separe fato e avaliação",
+        "texto": "Identifique afirmações verificáveis, opiniões e previsões. Um projeto apresentado não equivale a uma norma já aprovada e vigente."
+      },
+      {
+        "titulo": "Compare fontes",
+        "texto": "Use o veículo citado para entender a questão e consulte fontes primárias para acompanhar desdobramentos. Organize a revisão por temas."
+      }
+    ],
+    "exemplo": "Uma notícia sobre proposta tributária deve ser resumida como proposta naquele momento. Se houver aprovação posterior, registre-a em uma nova entrada, com data própria.",
+    "atencao": "As questões deste acervo retratam a época da prova. O resumo ensina um método de leitura e não substitui o acompanhamento de notícias recentes.",
+    "fontes": [],
+    "juridico": false
+  },
+  {
+    "id": "inclusao",
+    "disciplina": "Atualidades e Noções sobre Direitos das Pessoas com Deficiência",
+    "titulo": "Inclusão e direitos da pessoa com deficiência",
+    "descricao": "Barreiras, participação e capacidade civil.",
+    "minutos": 3,
+    "pontos": [
+      {
+        "titulo": "Pessoa e barreiras",
+        "texto": "A Lei Brasileira de Inclusão relaciona impedimentos de longo prazo à interação com barreiras que podem obstruir a participação plena e efetiva em igualdade de condições."
+      },
+      {
+        "titulo": "Capacidade civil",
+        "texto": "A deficiência não afeta, por si, a plena capacidade civil. O art. 6º inclui direitos relacionados a casamento, família e adoção."
+      },
+      {
+        "titulo": "Acessibilidade",
+        "texto": "Ao analisar um caso, identifique qual barreira impede a participação e qual medida promove acesso e autonomia."
+      }
+    ],
+    "exemplo": "Uma barreira atitudinal pode surgir quando uma pessoa é impedida de participar apenas por uma suposição sobre sua deficiência, sem considerar seus direitos e condições.",
+    "atencao": "Não confunda deficiência com incapacidade civil automática. Leia os requisitos específicos apresentados no caso.",
+    "fontes": [
+      {
+        "titulo": "Lei Brasileira de Inclusão · arts. 2º e 6º",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-publicacaooriginal-147468-pl.html"
+      }
+    ],
+    "juridico": true
+  }
+]

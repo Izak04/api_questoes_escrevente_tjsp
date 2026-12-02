@@ -1,0 +1,192 @@
+[
+ {
+  "disciplina": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Haviam muitos problemas na votação.",
+   "B": "Houveram muitos problemas na votação.",
+   "C": "Havia muitos problemas na votação.",
+   "D": "Fazem dois anos que ele trabalha no fórum.",
+   "E": "Existe muitos problemas na votação."
+  },
+  "gabarito": "C",
+  "comentario": "'Haver' no sentido de 'existir' é impessoal e fica na 3ª pessoa do singular: 'Havia muitos problemas'.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 1
+ },
+ {
+  "disciplina": "Língua Portuguesa",
+  "assunto": "Crase",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "medio",
+  "enunciado": "Complete a frase: 'Refiro-me ___ funcionárias que chegaram cedo.'",
+  "alternativas": {
+   "A": "a",
+   "B": "à",
+   "C": "às",
+   "D": "as",
+   "E": "há"
+  },
+  "gabarito": "C",
+  "comentario": "'Referir-se' exige a preposição 'a' e o termo seguinte admite artigo feminino plural ('as funcionárias'): a + as = às.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 2
+ },
+ {
+  "disciplina": "Matemática",
+  "assunto": "Porcentagem",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "Quanto é 20% de 350?",
+  "alternativas": {
+   "A": "60",
+   "B": "65",
+   "C": "70",
+   "D": "75",
+   "E": "80"
+  },
+  "gabarito": "C",
+  "comentario": "0,20 × 350 = 70.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 3
+ },
+ {
+  "disciplina": "Matemática",
+  "assunto": "Regra de três",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "medio",
+  "enunciado": "Três escreventes digitam 90 páginas em 2 horas. Mantido o mesmo ritmo, quantas páginas cinco escreventes digitam em 2 horas?",
+  "alternativas": {
+   "A": "120",
+   "B": "135",
+   "C": "150",
+   "D": "180",
+   "E": "200"
+  },
+  "gabarito": "C",
+  "comentario": "Grandezas diretamente proporcionais: 90/3 = 30 páginas por escrevente; 30 × 5 = 150.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 4
+ },
+ {
+  "disciplina": "Direito Constitucional",
+  "assunto": "Direitos e garantias fundamentais",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "A regra segundo a qual a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito (CF, art. 5º, XXXV) consagra o princípio da:",
+  "alternativas": {
+   "A": "Legalidade estrita",
+   "B": "Inafastabilidade da jurisdição",
+   "C": "Presunção de inocência",
+   "D": "Duplo grau de jurisdição",
+   "E": "Anterioridade"
+  },
+  "gabarito": "B",
+  "comentario": "É o princípio da inafastabilidade (ou acesso à justiça).",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 5
+ },
+ {
+  "disciplina": "Direito Constitucional",
+  "assunto": "Remédios constitucionais",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "O remédio constitucional adequado para proteger a liberdade de locomoção é o:",
+  "alternativas": {
+   "A": "Mandado de segurança",
+   "B": "Habeas data",
+   "C": "Mandado de injunção",
+   "D": "Habeas corpus",
+   "E": "Ação popular"
+  },
+  "gabarito": "D",
+  "comentario": "CF, art. 5º, LXVIII: habeas corpus protege a liberdade de locomoção.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 6
+ },
+ {
+  "disciplina": "Direito Administrativo",
+  "assunto": "Princípios",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "medio",
+  "enunciado": "Não consta expressamente do caput do art. 37 da Constituição Federal, como princípio da Administração Pública, o princípio da:",
+  "alternativas": {
+   "A": "Legalidade",
+   "B": "Impessoalidade",
+   "C": "Moralidade",
+   "D": "Publicidade",
+   "E": "Razoabilidade"
+  },
+  "gabarito": "E",
+  "comentario": "O caput do art. 37 traz legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade é princípio implícito.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 7
+ },
+ {
+  "disciplina": "Direito Penal",
+  "assunto": "Tentativa",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "medio",
+  "enunciado": "Segundo o Código Penal, diz-se o crime tentado quando, iniciada a execução:",
+  "alternativas": {
+   "A": "o agente desiste voluntariamente de prosseguir",
+   "B": "o agente se arrepende e impede o resultado",
+   "C": "não se consuma por circunstâncias alheias à vontade do agente",
+   "D": "o resultado ocorre de modo diverso do pretendido",
+   "E": "o meio empregado é absolutamente ineficaz"
+  },
+  "gabarito": "C",
+  "comentario": "CP, art. 14, II. As alternativas A e B descrevem desistência voluntária e arrependimento eficaz (art. 15).",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 8
+ },
+ {
+  "disciplina": "Direito Processual Civil",
+  "assunto": "Prazos",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "Segundo o CPC, na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão:",
+  "alternativas": {
+   "A": "todos os dias corridos",
+   "B": "somente os dias úteis",
+   "C": "apenas dias de segunda a quinta",
+   "D": "dias corridos, exceto feriados nacionais",
+   "E": "dias úteis, exceto quando o prazo for superior a 15 dias"
+  },
+  "gabarito": "B",
+  "comentario": "CPC, art. 219: contam-se somente os dias úteis.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 9
+ },
+ {
+  "disciplina": "Informática",
+  "assunto": "Atalhos",
+  "banca": "Autoral",
+  "ano": 2026,
+  "dificuldade": "facil",
+  "enunciado": "No Microsoft Word, o atalho de teclado Ctrl+Z tem a função de:",
+  "alternativas": {
+   "A": "Salvar o documento",
+   "B": "Desfazer a última ação",
+   "C": "Recortar o texto selecionado",
+   "D": "Abrir nova janela",
+   "E": "Imprimir"
+  },
+  "gabarito": "B",
+  "comentario": "Ctrl+Z desfaz a última ação.",
+  "prova": "Questões autorais (exemplo)",
+  "numero": 10
+ }
+]
